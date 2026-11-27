@@ -10,7 +10,7 @@ play logger to `LOGGER_ID`, blacklist, welcome panel when added to a group.
 
 ## Deploy
 
-[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/TEAM-ISTKHAR/IstkharMusic)
+[![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Noty-Codder/gucciuuu)
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.app/new/template?template=https://github.com/TEAM-ISTKHAR/IstkharMusic)
 
 1. Fill `.env` (API_ID, API_HASH, TOKEN, STRING1, MONGO_URI, OWNER_ID, LOGGER_ID). YouTube API is already set.
